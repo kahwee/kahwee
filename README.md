@@ -1,11 +1,11 @@
 # Hi, I’m KahWee Teng
 
-I build reusable interfaces for the web, desktop and terminal.
+I build reusable interfaces for the web and terminal.
 
 ## Live demos
 
 - [BaseUI TanStack Table](https://kahwee.github.io/baseui-tanstack-table/?path=/story/components-datatable--with-pagination) · React tables with app-controlled pagination.
-- [GPUI Jig](https://kahwee.github.io/gpui-jig/) · Unstyled components for native Rust apps.
+- [Ratagrid](https://kahwee.github.io/ratagrid/) · A searchable, sortable Rust grid for the terminal.
 - [SF Map SVG](https://kahwee.github.io/sf-map-svg/playground.html) · Offline maps of San Francisco.
 
 ## On [kahwee.com](https://kahwee.com/)
